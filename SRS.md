@@ -68,3 +68,7 @@ The Plant E-Care  App represents a cutting-edge solution designed to revolutioni
 1. the Intuitive shall user shall interface design to make it easy for users to navigate and find relevant information about plant care.
 2. the app shall Clear and concise instructions for users to understand how to care for their plants effectively.
 3. the Dependable shall performance, ensuring that the application functions reliably without crashes or errors.
+
+# Use Case
+
+![use](https://github.com/MahmoudAyman2/Plante-care/assets/163130879/80418278-c290-411c-80cd-8b5a20d1e239)
