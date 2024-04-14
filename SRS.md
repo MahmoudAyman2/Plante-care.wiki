@@ -1,25 +1,17 @@
+# Introduction
+The Plant E-Care  App represents a cutting-edge solution designed to revolutionize how individuals care for and interact with their plants. As people's schedules grow busier, maintaining optimal conditions for plant health can be challenging. This innovative application leverages smart technology to create a seamless and user-friendly platform that caters to the unique needs of plants, it facilitates the process of searching for specific types and their locations in nurseries near the user.
 
-# Constraints
-1. Budget: Limited financial resources may constrain the types of technology or tools you can use for plant care, as well as the scale of the project.
-2. Time: Time constraints may limit the amount of time you can spend on plant care activities, especially if the project is part-time or if you have other responsibilities.
-
-3. Space: Limited space may restrict the number or types of plants you can care for, especially if you are working in a small indoor environment or a crowded outdoor area.
 
 
 # Actors/Roles
 * Client : who are passionate about plants and gardening, seeking unique and rare specimens to add to their collections or gardens.
 * Nursery Owner : is an expert in plants, possessing in-depth knowledge about various species, their care requirements, propagation methods, and best practices for cultivation.
 
-# Assumptions
-1. Access to Sunlight: You can assume access to adequate sunlight for plant growth, either through natural sunlight for outdoor plants or artificial lighting for indoor plants.
-2. Availability of Water: You can assume a consistent and reliable source of water for plant irrigation, either through a municipal water supply or an alternative water source such as rainwater harvesting.
+# Use Case
 
-3. Suitable Growing Medium: You can assume access to a suitable growing medium such as soil, potting mix, or hydroponic systems to support plant growth and nutrient uptake.
+![use](https://github.com/MahmoudAyman2/Plante-care/assets/163130879/80418278-c290-411c-80cd-8b5a20d1e239)
 
 
-
-# Introduction
-The Plant E-Care  App represents a cutting-edge solution designed to revolutionize how individuals care for and interact with their plants. As people's schedules grow busier, maintaining optimal conditions for plant health can be challenging. This innovative application leverages smart technology to create a seamless and user-friendly platform that caters to the unique needs of plants, it facilitates the process of searching for specific types and their locations in nurseries near the user.
 
 # Functional Requirements
 1. The application shall show a login option to the user.
@@ -69,9 +61,20 @@ The Plant E-Care  App represents a cutting-edge solution designed to revolutioni
 2. the app shall Clear and concise instructions for users to understand how to care for their plants effectively.
 3. the Dependable shall performance, ensuring that the application functions reliably without crashes or errors.
 
-# Use Case
+# Constraints
+1. Budget: Limited financial resources may constrain the types of technology or tools you can use for plant care, as well as the scale of the project.
+2. Time: Time constraints may limit the amount of time you can spend on plant care activities, especially if the project is part-time or if you have other responsibilities.
 
-![use](https://github.com/MahmoudAyman2/Plante-care/assets/163130879/80418278-c290-411c-80cd-8b5a20d1e239)
+3. Space: Limited space may restrict the number or types of plants you can care for, especially if you are working in a small indoor environment or a crowded outdoor area.
+
+
+# Assumptions
+1. Access to Sunlight: You can assume access to adequate sunlight for plant growth, either through natural sunlight for outdoor plants or artificial lighting for indoor plants.
+2. Availability of Water: You can assume a consistent and reliable source of water for plant irrigation, either through a municipal water supply or an alternative water source such as rainwater harvesting.
+
+3. Suitable Growing Medium: You can assume access to a suitable growing medium such as soil, potting mix, or hydroponic systems to support plant growth and nutrient uptake.
+
+
 
 # Use Case Descriptions
 
