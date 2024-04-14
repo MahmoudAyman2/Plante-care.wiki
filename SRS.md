@@ -8,12 +8,15 @@ The Plant E-Care  App represents a cutting-edge solution designed to revolutioni
 * Nursery Owner : is an expert in plants, possessing in-depth knowledge about various species, their care requirements, propagation methods, and best practices for cultivation.
 
 # Use Case
+![USE](https://github.com/MahmoudAyman2/Plante-care/assets/163130879/42a30efa-863d-4653-ae6d-f5d498b3dbca)
 
-![use](https://github.com/MahmoudAyman2/Plante-care/assets/163130879/80418278-c290-411c-80cd-8b5a20d1e239)
+![USEE](https://github.com/MahmoudAyman2/Plante-care/assets/163130879/57a7095a-f90d-475f-9232-a358883c6407)
+
 
 
 
 # Functional Requirements
+
 1. The application shall show a login option to the user.
 2. The system must allow users to login using a unique identifier (username or email address) and a password.
 3. The system must securely store user passwords.
