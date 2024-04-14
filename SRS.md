@@ -93,3 +93,14 @@ Flow of activities | The Actor
 . | The client: Opens the Plant Care Application on their mobile device.
 . | The Application: Opens the Plant Care Application on their mobile device.
 Exceptions | If there is a technical issue or a problem retrieving data.
+
+Use Case Name | Home Page 
+---|---
+Actors | Client
+Description | View the Home Screen with Upcoming Events and announcements, which includes information about upcoming events and announcements related to plant care.
+Pre-Condition | Login
+Post-Condition | Giving information about upcoming plant care events and announcements relevant to their interests.
+Flow of activities | The Actor
+. | The client: Opens the Plant Care Application on their mobile device.
+. | The Application: Opens the Plant Care Application on their mobile device.
+Exceptions | If there is a technical issue or a problem retrieving data.
