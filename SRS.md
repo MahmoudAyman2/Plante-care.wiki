@@ -79,7 +79,7 @@ The Plant E-Care  App represents a cutting-edge solution designed to revolutioni
 
 
 
-# Use Case Descriptions
+
 
 
 ![2](https://github.com/MahmoudAyman2/Plante-care/assets/163130879/27e66c60-c13e-463d-a34e-d61bdd790851)
