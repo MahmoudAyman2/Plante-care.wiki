@@ -63,7 +63,7 @@ Flow of activities | The Actor
 Exceptions | -
 
 
-Use Case Name | Delete comment
+Use Case Name | Delete comment.
 ---|--- 
 Actors | The Admin.
 Description | The Admin can delete any inappropriate comment.
@@ -92,45 +92,31 @@ Exceptions | -
 3. The system must securely store user passwords.
 4. The system must enforce minimum password complexity requirements.
 5. Users can login using social media accounts (e.g., Facebook, Google).
-
-6. Sign up option.
-7. The system must allow new users to create accounts by providing necessary information (e.g., name, email address, password).
-8. The system must enforce password-strength rules during registration.
-9. The system must validate input data for completeness and accuracy.
-
-10. Forgot password functionality.
-11. The system must provide a mechanism for users to reset their passwords if they forget them.
-
-12. The application shall send notifications to users that enable notifications.
-13. Users can receive push notifications for relevant events and updates.
-
-14. The application has Location-Based Weather Access.
-15. Users can allow the application to access their current location.
-16. Users can receive real-time weather information based on their location.
-
-17. Plants suggestion.
-18. Users can receive plant recommendations based on their local weather conditions.
-19. Users can view information on suggested plants, including care instructions and growth patterns.
-
-20. The application shows the user nearby plant nurseries.
-21. Users can use a map or location-based service to find nearby plant nurseries.
-22. Users can search for specific types of plants within these plant nurseries.
-23. Nurseries can update their plant inventory on the app.
-24. Users can check the real-time availability of plants in each plant nursery.
-
-25. User Interaction.
-26. Users can mark and unmark plants as favorites.
-
-27. User Profile.
-28. Users can create and update their profiles.
-29. Users can track preferences, favorite plants, and past interactions.
-
-30. The application has user assistance/ support.
-31. Users can access a help or FAQ section within the app.
-32. Users can seek assistance through a customer support system.
+6. The system must allow new users to create accounts by providing necessary information (e.g., name, email address, password).
+7. The system must enforce password-strength rules during registration.
+8. The system must validate input data for completeness and accuracy.
+9. The system must provide a mechanism for users to reset their passwords if they forget them.
+10. The application shall send notifications to users that enable notifications.
+11. Users can receive push notifications for relevant events and updates.
+12. The application has Location-Based Weather Access.
+13. Users can allow the application to access their current location.
+14. Users can receive real-time weather information based on their location.
+15. Users can receive plant recommendations based on their local weather conditions.
+16. Users can view information on suggested plants, including care instructions and growth patterns.
+17. The application shows the user nearby plant nurseries.
+18. Users can use a map or location-based service to find nearby plant nurseries.
+19. Users can search for specific types of plants within these plant nurseries.
+20. Nurseries can update their plant inventory on the app.
+21. Users can check the real-time availability of plants in each plant nursery.
+22. Users can mark and unmark plants as favorites.
+23. Users can create and update their profiles.
+24. Users can track preferences, favorite plants, and past interactions.
+25. The application has user assistance/ support.
+26. Users can access a help or FAQ section within the app.
+27. Users can seek assistance through a customer support system.
 
 # Quality Attributes
-1. the Intuitive shall user shall interface design to make it easy for users to navigate and find relevant information about plant care.
+1. the Intuitive user shall interface design to make it easy for users to navigate and find relevant information about plant care.
 2. the app shall Clear and concise instructions for users to understand how to care for their plants effectively.
 3. the Dependable shall performance, ensuring that the application functions reliably without crashes or errors.
 
