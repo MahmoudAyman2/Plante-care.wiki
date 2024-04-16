@@ -82,10 +82,7 @@ The Plant E-Care  App represents a cutting-edge solution designed to revolutioni
 
 
 
-![2](https://github.com/MahmoudAyman2/Plante-care/assets/163130879/27e66c60-c13e-463d-a34e-d61bdd790851)
-![3](https://github.com/MahmoudAyman2/Plante-care/assets/163130879/723ab1a0-0dd0-4c5f-950f-ca0096b10fc3)
-![4](https://github.com/MahmoudAyman2/Plante-care/assets/163130879/64e78d5b-a84c-4081-baad-a01d5171e02a)
-![5](https://github.com/MahmoudAyman2/Plante-care/assets/163130879/cd92afeb-6f93-4957-b31f-ba7980d05f21)
+
 
 # Use Case Descriptions
 
@@ -100,13 +97,49 @@ Flow of activities | The Actor
 . | The Application: Opens the Plant Care Application on their mobile device.
 Exceptions | If there is a technical issue or a problem retrieving data.
 
-Use Case Name | Home Page 
----|---
-Actors | Client
-Description | View the Home Screen with Upcoming Events and announcements, which includes information about upcoming events and announcements related to plant care.
-Pre-Condition | Login
-Post-Condition | Giving information about upcoming plant care events and announcements relevant to their interests.
+Use Case Name | Enable Nursery
+---|--- 
+Actors | The Admin.
+Description | The Admin can enable or disable any nursery.
+Pre-Condition | The Admin is logged in, and the nursery owner adds a nursery.
+Post-Condition | Display nursery.
 Flow of activities | The Actor
-. | The client: Opens the Plant Care Application on their mobile device.
-. | The Application: Opens the Plant Care Application on their mobile device.
-Exceptions | If there is a technical issue or a problem retrieving data.
+. | Add a nursery.
+. | Enable Nursery.
+Exceptions | -
+
+
+Use Case Name | disable Nursery
+---|--- 
+Actors | The Admin.
+Description | The Admin can enable or disable any nursery.
+Pre-Condition | The Admin is logged in, and the nursery owner adds a nursery.
+Post-Condition | hide nursery.
+Flow of activities | The Actor
+. | Add a nursery.
+. | disable Nursery.
+Exceptions | -
+
+
+Use Case Name | Delete Post
+---|--- 
+Actors | The Admin.
+Description | The Admin can delete any inappropriate posts.
+Pre-Condition | login
+Post-Condition | The post will be deleted.
+Flow of activities | The Actor
+. | Add an inappropriate post.
+. | Delete the post.
+Exceptions | -
+
+
+Use Case Name | Delete comment
+---|--- 
+Actors | The Admin.
+Description | The Admin can delete any inappropriate comment.
+Pre-Condition | login
+Post-Condition | The comment will be deleted.
+Flow of activities | The Actor
+. | Add an inappropriate comment.
+. | Delete the comment.
+Exceptions | -
