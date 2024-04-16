@@ -144,3 +144,14 @@ Flow of activities | The Actor
 . | Add an inappropriate comment.
 . | Delete the comment.
 Exceptions | -
+
+Use Case Name | Edit Profile
+---|--- 
+Actors | The Nursery Owner.
+Description | Changing the user’s name, e-mail, phone number, password, and location.
+Pre-Condition | login
+Post-Condition | 
+Flow of activities | The Actor
+. | Add an inappropriate comment.
+. | Delete the comment.
+Exceptions | -
