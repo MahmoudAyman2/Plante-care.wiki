@@ -4,8 +4,9 @@ The Plant E-Care  App represents a cutting-edge solution designed to revolutioni
 
 
 # Actors/Roles
-* Client : who are passionate about plants and gardening, seeking unique and rare specimens to add to their collections or gardens.
-* Nursery Owner : is an expert in plants, possessing in-depth knowledge about various species, their care requirements, propagation methods, and best practices for cultivation.
+* Client: who are passionate about plants and gardening, seeking unique and rare specimens to add to their collections or gardens.
+* Nursery Owner: is an expert in plants, possessing in-depth knowledge about various species, their care requirements, propagation methods, and best practices for cultivation.
+* Admin: can edit or delete any post or comment, also can enable or disable any nursery.
 
 # Use Case
 ![USE](https://github.com/MahmoudAyman2/Plante-care/assets/163130879/42a30efa-863d-4653-ae6d-f5d498b3dbca)
