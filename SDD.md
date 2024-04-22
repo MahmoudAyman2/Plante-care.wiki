@@ -10,6 +10,12 @@
 * Sending notifications to users when plants require watering, fertilizing, or other care actions based on monitored data.
 * Automating watering schedules based on soil moisture levels or predicted weather conditions.
 
+# 2. System Architecture
+
+
+
+
+
 
 # Conceptual Class Diagram
 
