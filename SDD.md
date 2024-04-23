@@ -20,6 +20,14 @@
 
 
 
+## Interactions
+
+
+# Design Patterns and Prinsciples
+
+
+
+
 
 
 # Conceptual Class Diagram
