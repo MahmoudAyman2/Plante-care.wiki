@@ -11,6 +11,7 @@
 * Automating watering schedules based on soil moisture levels or predicted weather conditions.
 
 # 2. System Architecture
+* Overview
 
 
 
