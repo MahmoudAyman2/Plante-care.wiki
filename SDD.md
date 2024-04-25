@@ -18,9 +18,17 @@
 
 ## Components
 * Installation Guide: Step-by-step instructions on how to install and set up the software.
+
+
 * Administrator Guide: Instructions for system administrators on how to configure, manage, and maintain the software.
-* Source Code: The actual programming code written to implement the software's functionality. This includes code files, scripts, configuration files, etc.
+
+
+* Source Code: The actual programming code written to implement the software's functionality. This includes code files, scripts, configuration files etc.
+
+
 * API Documentation (if applicable): Documentation for any APIs exposed by the software, including endpoints, parameters, and usage examples.
+
+
 * Testing Documentation: Test plans, test cases, and other testing-related documents that detail how the software will be tested to ensure its quality and reliability.
 
 
