@@ -53,7 +53,7 @@
 
 
 
-# Design Patterns and Prinsciples
+# 3. Design Patterns and Prinsciples
 
 ## Design Patterns
 * Model-View-Controller (MVC):
@@ -85,6 +85,6 @@ Identify and define specific interfaces that cater to the needs of individual cl
 
 
 
-# Data Design
+# 4. Data Design
 
 ## Database schema 
