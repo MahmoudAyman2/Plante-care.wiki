@@ -11,16 +11,28 @@
 * Automating watering schedules based on soil moisture levels or predicted weather conditions.
 
 # 2. System Architecture
-## Overview
+##  Overview
+
 
 
 
 ## Components
+* Installation Guide: Step-by-step instructions on how to install and set up the software.
+* Administrator Guide: Instructions for system administrators on how to configure, manage, and maintain the software.
+* Source Code: The actual programming code written to implement the software's functionality. This includes code files, scripts, configuration files, etc.
+* API Documentation (if applicable): Documentation for any APIs exposed by the software, including endpoints, parameters, and usage examples.
+* Testing Documentation: Test plans, test cases, and other testing-related documents that detail how the software will be tested to ensure its quality and reliability.
+
 
 
 
 
 ## Interactions
+* Requirements Gathering: Documentation specialists collaborate with stakeholders and development teams to gather and document requirements. 
+* Documentation Planning: During the planning phase of software development, teams discuss documentation needs and requirements. 
+* Testing and Documentation: Testing teams refer to documentation to create test cases and scenarios that ensure the software meets its requirements.
+* Feedback Loop: Throughout the development process, there is a continuous feedback loop between developers, testers,
+* Documentation Updates: After the software is released, documentation specialists continue to update documentation as needed.
 
 
 # Design Patterns and Prinsciples
