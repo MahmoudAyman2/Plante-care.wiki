@@ -24,29 +24,59 @@
 * Testing Documentation: Test plans, test cases, and other testing-related documents that detail how the software will be tested to ensure its quality and reliability.
 
 
+![GIT](https://github.com/MahmoudAyman2/Plante-care/assets/163130879/ab3de77d-8389-4303-969c-55b6c01d8837)
+
+
+
 
 
 
 ## Interactions
 * Requirements Gathering: Documentation specialists collaborate with stakeholders and development teams to gather and document requirements. 
+
 * Documentation Planning: During the planning phase of software development, teams discuss documentation needs and requirements. 
+
 * Testing and Documentation: Testing teams refer to documentation to create test cases and scenarios that ensure the software meets its requirements.
-* Feedback Loop: Throughout the development process, there is a continuous feedback loop between developers, testers,
+
+* Feedback Loop: Throughout the development process, there is a continuous feedback loop between developers, testers.
+
 * Documentation Updates: After the software is released, documentation specialists continue to update documentation as needed.
+
+
 
 
 # Design Patterns and Prinsciples
 
+## Design Patterns
+* Model-View-Controller (MVC):
+Separates the application into three interconnected components: the Model (data and business logic), the View (user interface), and the Controller (handles user input and interaction).
+
+
+* Factory Method Pattern:
+Defines an interface for creating objects but allows subclasses to alter the type of objects that will be created.
+
+
+* Observer Pattern:
+Defines a one-to-many dependency between objects so that when one object changes state, all its dependents are notified and updated automatically.
+
+## Principles 
+* Single Responsibility Principle (SRP):
+Ensure that each class or module in your project has a single responsibility, meaning it should have only one reason to change.
+
+
+* Open/Closed Principle (OCP):
+Classes should be open for extension but closed for modification. This means that you should be able to add new functionality to a class without altering its existing code.
+
+
+* Liskov Substitution Principle (LSP):
+Ensure that subclasses can be substituted for their base classes without altering the correctness of the program.
+
+
+* Interface Segregation Principle (ISP):
+Identify and define specific interfaces that cater to the needs of individual clients or modules. Avoid creating large, monolithic interfaces that force clients to depend on methods 
 
 
 
+# Data Design
 
-
-# Conceptual Class Diagram
-
-![GIT](https://github.com/MahmoudAyman2/Plante-care/assets/163130879/ab3de77d-8389-4303-969c-55b6c01d8837)
-
-
-# Data Flow Diagram
-
-![Untitled (3)](https://github.com/MahmoudAyman2/Plante-care/assets/163130879/20a46940-8a0d-4241-aa3e-99cb9746887f)
+## Database schema 
