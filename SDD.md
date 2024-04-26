@@ -88,3 +88,5 @@ Identify and define specific interfaces that cater to the needs of individual cl
 # 4. Data Design
 
 ## Database schema 
+
+![Untitled (1)](https://github.com/MahmoudAyman2/Plante-care/assets/163130879/45a2f31f-5764-4127-a397-95d893390a3d)
