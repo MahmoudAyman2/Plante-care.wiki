@@ -89,7 +89,7 @@ Identify and define specific interfaces that cater to the needs of individual cl
 
 ## Database schema 
 
-![Untitled (1)](https://github.com/MahmoudAyman2/Plante-care/assets/163130879/45a2f31f-5764-4127-a397-95d893390a3d)
+![6e538a51-1c3a-4b1d-a505-2d1d6275250d](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/2b764b96-6324-46e0-9022-d50785ab5d5b)
 
 
 ## Data Flow Diagram
@@ -98,13 +98,12 @@ Identify and define specific interfaces that cater to the needs of individual cl
 
 
 # 5. Ui Design
-![Screenshot 2024-04-28 142547](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/19494be9-12c9-4685-97f2-93584b975adc)
-![Screenshot 2024-04-28 142500](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/dfd556a9-7923-4447-9c5d-fd63503e482e)
-![Screenshot 2024-04-28 142411](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/0cce9a27-5c21-4499-93e9-722d247404f6)
-![Screenshot 2024-04-28 142337](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/66f55c86-529b-4844-ac67-61fae08d1eb0)
-![Screenshot 2024-04-28 144539](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/ab4f52e3-1d18-4d59-a83c-9167df8261e0)
-
-
-
-![Screenshot 2024-04-28 144724](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/8db8d4d9-7cfe-4ba2-abd8-1b3bb4a0f2b6)
+![Screenshot 2024-04-28 142500](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/93531cc9-c437-4d81-9f50-6948805e7c17)
+![Screenshot 2024-04-28 142337](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/c5b325f1-9d86-43fb-9309-19ea68e4267d)
+![Screenshot 2024-04-28 142547](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/aaefe396-574c-4f2f-acbf-5ccc141a4fed)
+![Screenshot 2024-04-28 144724](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/60228af0-5df4-420b-a03e-77ee03c18ee8)
+![Screenshot 2024-04-28 144710](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/1f1e4728-d8bc-493b-95d8-c34bd6e940a5)
+![Screenshot 2024-04-28 144634](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/442fcc8d-4891-4304-a9de-5927362859b9)
+![Screenshot 2024-04-28 144539](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/fea4cc65-9d50-443f-aadf-3ae32f009fdf)
+![Screenshot 2024-04-28 142411](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/d2480951-0b0e-45a3-84d3-e4ba83fb1f80)
 
