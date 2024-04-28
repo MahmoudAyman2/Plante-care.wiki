@@ -139,10 +139,10 @@ Exceptions | -
 ![Screenshot 2024-04-28 142500](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/dfd556a9-7923-4447-9c5d-fd63503e482e)
 ![Screenshot 2024-04-28 142411](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/0cce9a27-5c21-4499-93e9-722d247404f6)
 ![Screenshot 2024-04-28 142337](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/66f55c86-529b-4844-ac67-61fae08d1eb0)
-
 ![Screenshot 2024-04-28 144539](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/ab4f52e3-1d18-4d59-a83c-9167df8261e0)
 
 
 
+![Screenshot 2024-04-28 144724](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/8db8d4d9-7cfe-4ba2-abd8-1b3bb4a0f2b6)
 
 
