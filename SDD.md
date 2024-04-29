@@ -92,6 +92,14 @@ Identify and define specific interfaces that cater to the needs of individual cl
 
 
 # 5. Ui Design
+##Wierframe
+
+
+
+##navigation
+
+
+##ui components
 ![Screenshot 2024-04-28 142500](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/93531cc9-c437-4d81-9f50-6948805e7c17)
 ![Screenshot 2024-04-28 142337](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/c5b325f1-9d86-43fb-9309-19ea68e4267d)
 ![Screenshot 2024-04-28 142547](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/aaefe396-574c-4f2f-acbf-5ccc141a4fed)
