@@ -1,14 +1,10 @@
 # 1. Introduction
 
 # 1.1 Purpose
-* Plant e-care systems could monitor various environmental factors such as light levels, temperature, humidity, 
-* These systems might automate tasks such as watering, fertilizing, and pruning based on plant type, stage of growth,
-* They could offer information and tips on plant care, including specific requirements for different plant species,
+
 
 # 1.2 Scope
-* Tracking environmental parameters such as light intensity, temperature, humidity, soil 
-* Sending notifications to users when plants require watering, fertilizing, or other care actions based on monitored data.
-* Automating watering schedules based on soil moisture levels or predicted weather conditions.
+The Plant E-Care App represents a cutting-edge solution designed to revolutionize how individuals care for and interact with their plants. As people's schedules grow busier, maintaining optimal conditions for plant health can be challenging. This innovative application leverages smart technology to create a seamless and user-friendly platform that caters to the unique needs of plants, it facilitates the process of searching for specific types and their locations in nurseries near the user.
 
 # 2. System Architecture
 ##  Overview
