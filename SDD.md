@@ -1,7 +1,10 @@
 # 1. Introduction
 
 # 1.1 Purpose
-
+- Providing solutions in how people care for and interact with their plants.
+- Facilitating the process of searching for specific types of plants.
+- Facilitating the process of searching for nurseries near the user.
+- Providing ways of communication between people and nursery owners.
 
 # 1.2 Scope
 The Plant E-Care App represents a cutting-edge solution designed to revolutionize how individuals care for and interact with their plants. As people's schedules grow busier, maintaining optimal conditions for plant health can be challenging. This innovative application leverages smart technology to create a seamless and user-friendly platform that caters to the unique needs of plants, it facilitates the process of searching for specific types and their locations in nurseries near the user.
