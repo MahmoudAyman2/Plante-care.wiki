@@ -7,7 +7,11 @@
 - Providing ways of communication between people and nursery owners.
 
 # 1.2 Scope
-The Plant E-Care App represents a cutting-edge solution designed to revolutionize how individuals care for and interact with their plants. As people's schedules grow busier, maintaining optimal conditions for plant health can be challenging. This innovative application leverages smart technology to create a seamless and user-friendly platform that caters to the unique needs of plants, it facilitates the process of searching for specific types and their locations in nurseries near the user.
+- User Access: Allow users to log in either via email or Google account.
+- Plant Search: Help users search for plants.
+- Searching for nurseries: Helping users search for nurseries either by location or by nursery name.
+- Tracking the condition of the plant: Helping the user take care of his plants by providing him with advice.
+- Communication: Facilitating communication between users and nursery owners.
 
 # 2. System Architecture
 ##  Overview
@@ -78,11 +82,8 @@ Classes should be open for extension but closed for modification. This means tha
 * Liskov Substitution Principle (LSP):
 Ensure that subclasses can be substituted for their base classes without altering the correctness of the program.
 
-
 * Interface Segregation Principle (ISP):
 Identify and define specific interfaces that cater to the needs of individual clients or modules. Avoid creating large, monolithic interfaces that force clients to depend on methods 
-
-
 
 # 4. Data Design
 
