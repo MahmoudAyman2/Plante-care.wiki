@@ -43,16 +43,8 @@
 
 
 ## Interactions
-* Requirements Gathering: Documentation specialists collaborate with stakeholders and development teams to gather and document requirements. 
 
-* Documentation Planning: During the planning phase of software development, teams discuss documentation needs and requirements. 
-
-* Testing and Documentation: Testing teams refer to documentation to create test cases and scenarios that ensure the software meets its requirements.
-
-* Feedback Loop: Throughout the development process, there is a continuous feedback loop between developers, testers.
-
-* Documentation Updates: After the software is released, documentation specialists continue to update documentation as needed.
-
+![Untitled (5)](https://github.com/MahmoudAyman2/Plante-care/assets/163130879/69356445-14d4-4dc2-ae2f-ddfe0020c236)
 
 
 
