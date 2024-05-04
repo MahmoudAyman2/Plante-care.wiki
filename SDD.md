@@ -89,10 +89,35 @@ Identify and define specific interfaces that cater to the needs of individual cl
 
 # 5. Ui Design
 ## Wierframe
+
 ![WhatsApp Image 2024-04-29 at 11 07 40 PM (2)](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/4d66e1a8-16d7-4cf4-9439-07122039156c)
+
+
+
+
+
+
 ![WhatsApp Image 2024-04-29 at 11 07 40 PM (1)](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/c246e092-ec62-43bd-9c4e-e5a5fa873461)
+
+
+
+
+
+
 ![WhatsApp Image 2024-04-29 at 11 07 40 PM](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/395f1878-0d2e-401f-98a7-dd947587d13e)
+
+
+
+
+
+
 ![WhatsApp Image 2024-04-29 at 11 07 39 PM (1)](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/303aab70-0dd9-4090-8113-94b7cefce594)
+
+
+
+
+
+
 ![WhatsApp Image 2024-04-29 at 11 07 39 PM](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/7bdf2181-41f1-4bf6-86df-f41c9c239d70)
 
 ## navigation
