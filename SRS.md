@@ -133,7 +133,9 @@ Exceptions | -
 
 3. Suitable Growing Medium: You can assume access to a suitable growing medium such as soil, potting mix, or hydroponic systems to support plant growth and nutrient uptake.
 
+# Conetxt Diagram
 
+![Untitled (6)](https://github.com/MahmoudAyman2/Plante-care/assets/163130879/0b6775a5-e7f6-4c2f-a2d4-2c8839757ea4)
 
 
 
