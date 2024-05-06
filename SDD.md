@@ -37,16 +37,9 @@
 
 ![GIT](https://github.com/MahmoudAyman2/Plante-care/assets/163130879/ab3de77d-8389-4303-969c-55b6c01d8837)
 
-
-
-
-
-
 ## Interactions
 
 ![Untitled (5)](https://github.com/MahmoudAyman2/Plante-care/assets/163130879/69356445-14d4-4dc2-ae2f-ddfe0020c236)
-
-
 
 # 3. Design Patterns and Prinsciples
 
@@ -54,10 +47,8 @@
 * Model-View-Controller (MVC):
 Separates the application into three interconnected components: the Model (data and business logic), the View (user interface), and the Controller (handles user input and interaction).
 
-
 * Factory Method Pattern:
 Defines an interface for creating objects but allows subclasses to alter the type of objects that will be created.
-
 
 * Observer Pattern:
 Defines a one-to-many dependency between objects so that when one object changes state, all its dependents are notified and updated automatically.
@@ -66,10 +57,8 @@ Defines a one-to-many dependency between objects so that when one object changes
 * Single Responsibility Principle (SRP):
 Ensure that each class or module in your project has a single responsibility, meaning it should have only one reason to change.
 
-
 * Open/Closed Principle (OCP):
 Classes should be open for extension but closed for modification. This means that you should be able to add new functionality to a class without altering its existing code.
-
 
 * Liskov Substitution Principle (LSP):
 Ensure that subclasses can be substituted for their base classes without altering the correctness of the program.
@@ -78,52 +67,18 @@ Ensure that subclasses can be substituted for their base classes without alterin
 Identify and define specific interfaces that cater to the needs of individual clients or modules. Avoid creating large, monolithic interfaces that force clients to depend on methods 
 
 # 4. Data Design
-
 ## Database schema 
 
 ![6e538a51-1c3a-4b1d-a505-2d1d6275250d](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/2b764b96-6324-46e0-9022-d50785ab5d5b)
 
-
-## Data Flow Diagram
-
-
 # 5. Ui Design
-## Wierframe
-
-![WhatsApp Image 2024-04-29 at 11 07 40 PM (2)](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/4d66e1a8-16d7-4cf4-9439-07122039156c)
-
-
-
-
-
-
-![WhatsApp Image 2024-04-29 at 11 07 40 PM (1)](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/c246e092-ec62-43bd-9c4e-e5a5fa873461)
-
-
-
-
-
-
-![WhatsApp Image 2024-04-29 at 11 07 40 PM](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/395f1878-0d2e-401f-98a7-dd947587d13e)
-
-
-
-
-
-
-![WhatsApp Image 2024-04-29 at 11 07 39 PM (1)](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/303aab70-0dd9-4090-8113-94b7cefce594)
-
-
-
-
-
-
-![WhatsApp Image 2024-04-29 at 11 07 39 PM](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/7bdf2181-41f1-4bf6-86df-f41c9c239d70)
+## Wireframe
+![Screenshot 2024-05-06 223417](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/6e0edf91-bd74-478f-8485-0516a12d5d1f)
 
 ## navigation
+![Screenshot 2024-05-06 223345](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/c3a9da51-9fc0-4fe9-9b0d-afcb8564a660)
 
-
-## ui components
+## Ui components
 ![Screenshot 2024-04-28 142500](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/93531cc9-c437-4d81-9f50-6948805e7c17)
 ![Screenshot 2024-04-28 142337](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/c5b325f1-9d86-43fb-9309-19ea68e4267d)
 ![Screenshot 2024-04-28 142547](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/aaefe396-574c-4f2f-acbf-5ccc141a4fed)
