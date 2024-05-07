@@ -1,4 +1,11 @@
-# Introduction
+# Conetxt Diagram
+
+![Untitled](https://github.com/MahmoudAyman2/Plante-care/assets/163130879/9e7f1cc3-b4b0-4ed6-a05d-ed582798e16a)
+
+
+
+
+# Introduction 
 The Plant E-Care  App represents a cutting-edge solution designed to revolutionize how individuals care for and interact with their plants. As people's schedules grow busier, maintaining optimal conditions for plant health can be challenging. This innovative application leverages smart technology to create a seamless and user-friendly platform that caters to the unique needs of plants, it facilitates the process of searching for specific types and their locations in nurseries near the user.
 
 
@@ -132,10 +139,3 @@ Exceptions | -
 2. Availability of Water: You can assume a consistent and reliable source of water for plant irrigation, either through a municipal water supply or an alternative water source such as rainwater harvesting.
 
 3. Suitable Growing Medium: You can assume access to a suitable growing medium such as soil, potting mix, or hydroponic systems to support plant growth and nutrient uptake.
-
-# Conetxt Diagram
-
-
-
-![Untitled](https://github.com/MahmoudAyman2/Plante-care/assets/163130879/9e7f1cc3-b4b0-4ed6-a05d-ed582798e16a)
-[Chapter3-Part1-2023-2 (2).pptx](https://github.com/MahmoudAyman2/Plante-care/files/15234750/Chapter3-Part1-2023-2.2.pptx)
