@@ -72,10 +72,7 @@ Identify and define specific interfaces that cater to the needs of individual cl
 ![6e538a51-1c3a-4b1d-a505-2d1d6275250d](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/2b764b96-6324-46e0-9022-d50785ab5d5b)
 
 # 5. Ui Design
-## Wireframe
-![Screenshot 2024-05-06 223417](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/6e0edf91-bd74-478f-8485-0516a12d5d1f)
-
-## navigation
+## Wireframe and Navigation
 ![Screenshot 2024-05-06 223345](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/c3a9da51-9fc0-4fe9-9b0d-afcb8564a660)
 
 ## Ui components
