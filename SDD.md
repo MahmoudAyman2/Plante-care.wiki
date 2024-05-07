@@ -85,3 +85,5 @@ Identify and define specific interfaces that cater to the needs of individual cl
 ![Screenshot 2024-04-28 144539](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/fea4cc65-9d50-443f-aadf-3ae32f009fdf)
 ![Screenshot 2024-04-28 142411](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/d2480951-0b0e-45a3-84d3-e4ba83fb1f80)
 
+https://www.figma.com/file/yfhcEDMtmeLjChKGMBcVFk/Plant-E-care-prototype?type=design&node-id=145-742&mode=design&t=hFbhzGsIBtfbHLIj-0
+
