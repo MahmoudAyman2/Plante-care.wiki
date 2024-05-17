@@ -23,7 +23,7 @@ The Plant E-Care  App represents a cutting-edge solution designed to revolutioni
 19. Users can create and update their profiles.
 20. Users can track preferences, favorite plants, and past interactions.
 21. Users can access a help or FAQ section within the app.
-22.Users can seek assistance through a customer support system.
+22. Users can seek assistance through a customer support system.
 
 # Quality Attributes
 1. the Intuitive user shall interface design to make it easy for users to navigate and find relevant information about plant care.
