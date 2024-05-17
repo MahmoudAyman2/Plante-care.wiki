@@ -40,15 +40,15 @@ The Plant E-Care  App represents a cutting-edge solution designed to revolutioni
 2. Time: Time constraints may limit the amount of time you can spend on plant care activities, especially if the project is part-time or if you have other responsibilities.
 3. Space: Limited space may restrict the number or types of plants you can care for, especially if you are working in a small indoor environment or a crowded outdoor area.
 
-# Assumptions
-1. Access to Sunlight: You can assume access to adequate sunlight for plant growth, either through natural sunlight for outdoor plants or artificial lighting for indoor plants.
-2. Availability of Water: You can assume a consistent and reliable source of water for plant irrigation, either through a municipal water supply or an alternative water source such as rainwater harvesting.
-3. Suitable Growing Medium: You can assume access to a suitable growing medium such as soil, potting mix, or hydroponic systems to support plant growth and nutrient uptake.
-
 # Actors/Roles
 * Client: who are passionate about plants and gardening, seeking unique and rare specimens to add to their collections or gardens.
 * Nursery Owner: is an expert in plants, possessing in-depth knowledge about various species, their care requirements, propagation methods, and best practices for cultivation.
 * Admin: can edit or delete any post or comment, also can enable or disable any nursery.
+
+# Assumptions
+1. Access to Sunlight: You can assume access to adequate sunlight for plant growth, either through natural sunlight for outdoor plants or artificial lighting for indoor plants.
+2. Availability of Water: You can assume a consistent and reliable source of water for plant irrigation, either through a municipal water supply or an alternative water source such as rainwater harvesting.
+3. Suitable Growing Medium: You can assume access to a suitable growing medium such as soil, potting mix, or hydroponic systems to support plant growth and nutrient uptake.
 
 # Use Case
 ![USE](https://github.com/MahmoudAyman2/Plante-care/assets/163130879/42a30efa-863d-4653-ae6d-f5d498b3dbca)
