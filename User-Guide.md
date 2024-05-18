@@ -13,7 +13,6 @@ This user guide is intended for:
 assist individuals with a common concern for indoor plants. In a world increasingly dominated by technology, our app aims to serve as a user-friendly and practical tool for plant enthusiasts, simplifying maintaining healthy houseplants. By seamlessly blending the convenience of smartphones with the essential care our plants require, we strive to make plant care more accessible and straightforward for everyone.
 
 # User Interface Overview:
-
 ## Description of the main interface elements:
 The main interface consists of the following elements:
 Navigation Menu: Provides access to different sections of the platform.
@@ -27,6 +26,7 @@ Notifications: Indicates notifications that have not yet been displayed.
 # Features and Functionality:
 
 ## Detailed explanations of each major feature.
+Search: Users can search for plats or nurseries using keywords, location, and other filters.
 
 ## Step-by-step guides for using specific functions.
 Detailed step-by-step guides are available within the platform's help section or knowledge base for using specific functions.
