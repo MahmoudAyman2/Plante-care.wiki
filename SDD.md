@@ -38,8 +38,8 @@
 ![GIT](https://github.com/MahmoudAyman2/Plante-care/assets/163130879/ab3de77d-8389-4303-969c-55b6c01d8837)
 
 ## Interactions
+![Untitled (11)](https://github.com/MahmoudAyman2/Plante-care/assets/163130879/db5be5be-6b67-4645-a539-9402a340d619)
 
-![Untitled (5)](https://github.com/MahmoudAyman2/Plante-care/assets/163130879/69356445-14d4-4dc2-ae2f-ddfe0020c236)
 
 # 3. Design Patterns and Prinsciples
 
