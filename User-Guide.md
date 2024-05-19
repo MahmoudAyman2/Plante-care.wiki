@@ -74,6 +74,11 @@ Users can export or save data by downloading images in PNG format
 # Troubleshooting and FAQs:
 
 ### Common issues and solutions.
+* Common issues such as:- 
+* login problems.
+* search errors.
+* Adding data issues.
+* Problems with logging in, searching, and adding information are solved by sending an email to technical support.
 
 ### Frequently asked questions and answers.
 
