@@ -1,17 +1,22 @@
 # 1. Introduction
 
 # 1.1 Purpose
-- Providing solutions in how people care for and interact with their plants.
-- Facilitating the process of searching for specific types of plants.
-- Facilitating the process of searching for nurseries near the user.
-- Providing ways of communication between people and nursery owners.
+1. Ease of Use.
+2. Functionality.
+3. Customization.
+4. Accuracy.
+5. Community Engagement.
+6. Scalability and Flexibility.
 
 # 1.2 Scope
-- User Access: Allow users to log in either via email or Google account.
-- Plant Search: Help users search for plants.
-- Searching for nurseries: Helping users search for nurseries either by location or by nursery name.
-- Tracking the condition of the plant: Helping the user take care of his plants by providing him with advice.
-- Communication: Facilitating communication between users and nursery owners.
+1. User Interface Design.
+2. Database Design.
+3. Feature Implementation.
+4. Integrate notification systems for reminders and alerts.
+5. Customization Options.
+6. Integration with External Services.
+7. Testing and Quality Assurance.
+8. Documentation and Support.
 
 # 2. System Architecture
 ##  Overview
