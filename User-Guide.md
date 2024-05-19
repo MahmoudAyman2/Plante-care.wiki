@@ -21,6 +21,14 @@ Weather section: Users can see the weather conditions.
 Notifications: Indicates notifications that have not yet been displayed.
 
 ### Explanation of menus, buttons, icons, and other interactive components.
+![settings](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/93b63f58-afe5-41ea-b529-0932bab8110e)
+![explore](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/37c74160-7b6a-458e-8670-c595f72f6c77)
+![plants](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/4d5d0a51-dab7-4b4b-937d-0abae3dbd35b)
+![weather](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/eb48dacc-4e8d-46dc-bcb4-33d1b7ef98fc)
+![notifications](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/8887422a-fe6e-4d77-aceb-ba4cbd98414d)
+![chat](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/07ca90c4-f6d6-4a68-b0ad-a8db854b13a3)
+![profile](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/8a52cd05-e96a-4a87-9d36-65c5b531a3e5)
+![search](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/937446eb-663b-4f59-b790-1500090b8c31)
 
 
 # Features and Functionality:
@@ -34,8 +42,10 @@ Detailed step-by-step guides are available within the platform's help section or
 # Data Input and Output:
 
 ### Explanation of data input methods.
+Data input methods include filling out data, uploading images, and selecting options from dropdown menus.
 
 ### Details on exporting or saving data.
+Users can export or save data by downloading images in PNG format
 
 
 # Troubleshooting and FAQs:
