@@ -33,8 +33,23 @@ Notifications: Indicates notifications that have not yet been displayed.
 
 # Features and Functionality:
 
-### Detailed explanations of each major feature.
+## Detailed explanations of each major feature.
 Search: Users can search for plats or nurseries using keywords, location, and other filters.
+
+
+chat: user can talk with nursery owner.
+
+
+settings: It can change the language and can activate night mode.
+
+
+wither: It shows the temperature depending on its location.
+
+
+profile: Update his information.
+
+
+Notifications: Show notification.
 
 ### Step-by-step guides for using specific functions.
 Detailed step-by-step guides are available within the platform's help section or knowledge base for using specific functions.
