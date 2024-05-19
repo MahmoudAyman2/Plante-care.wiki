@@ -117,8 +117,6 @@ A11: Yes, you can change the app's theme by going to the "Settings" menu and sel
 
 # Tips and Best Practices:
 ### Suggestions for efficient use of the software.
-
-### Best practices to enhance user experience.
 * Complete Your Profile.
 * Add Detailed Plant Profiles.
 * Take Advantage of the Community.
@@ -129,6 +127,7 @@ A11: Yes, you can change the app's theme by going to the "Settings" menu and sel
 * Sync Across Devices.
 * Utilize the Support Resources.
 * Experiment with App Settings.
+### Best practices to enhance user experience.
 
 # User Permissions and Security:
 ### Information on user roles and permissions.
