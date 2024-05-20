@@ -56,7 +56,7 @@ Notifications: Indicates notifications that have not yet been displayed.
 * Notifications: Show notification.
 ### Step-by-step guides for using specific functions.
 
-## Step-by-step guides for using plant-e-care.
+# Step-by-step guides for using plant-e-care.
 
 1. Create an Account:
 * Enter your email address and create a password.
