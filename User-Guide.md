@@ -20,7 +20,7 @@ Notifications: Indicates notifications that have not yet been displayed.
 ### Explanation of menus, buttons, icons, and other interactive components.
 ![settings](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/93b63f58-afe5-41ea-b529-0932bab8110e)
 
-It can change the language and activate night mode.
+* It can change the language and activate night mode.
 
 ![explore](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/37c74160-7b6a-458e-8670-c595f72f6c77)
 
@@ -28,23 +28,23 @@ It can change the language and activate night mode.
 
 ![weather](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/eb48dacc-4e8d-46dc-bcb4-33d1b7ef98fc)
 
-It shows the temperature depending on its location.
+* It shows the temperature depending on its location.
 
 ![notifications](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/8887422a-fe6e-4d77-aceb-ba4cbd98414d)
 
-Show notification.
+* Show notification.
 
 ![chat](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/07ca90c4-f6d6-4a68-b0ad-a8db854b13a3)
 
-The user can talk with the nursery owner.
+* The user can talk with the nursery owner.
 
 ![profile](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/8a52cd05-e96a-4a87-9d36-65c5b531a3e5)
 
-The user can edit his information.
+* The user can edit his information.
 
 ![search](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/937446eb-663b-4f59-b790-1500090b8c31)
 
-Users can search for plats or nurseries using keywords, location, and other filters.
+* Users can search for plats or nurseries using keywords, location, and other filters.
 
 # Features and Functionality:
 ### Detailed explanations of each major feature.
