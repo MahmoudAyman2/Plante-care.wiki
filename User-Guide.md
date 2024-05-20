@@ -55,7 +55,18 @@ Notifications: Indicates notifications that have not yet been displayed.
 * Profile: The user can edit his information.
 * Notifications: Show notification.
 ### Step-by-step guides for using specific functions.
-Detailed step-by-step guides are available within the platform's help section or knowledge base for using specific functions.
+
+## Step-by-step guides for using plant-e-care.
+
+1. Create an Account:
+* Enter your email address and create a password,
+
+2. Set Preferences:
+* You might be asked to set your preferences regarding notifications, interests (e.g., indoor plants, garden plants), and location for personalized suggestions.
+
+3 Search for a specific plant:
+* You can search for the specific plant and it will show you the details
+
 
 # Data Input and Output:
 ### Explanation of data input methods.
