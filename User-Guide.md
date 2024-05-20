@@ -1,5 +1,5 @@
 # Introduction:
-### Overview:
+## Overview:
 Welcome to the User Guide for the plant-e-care Platform! This guide is designed to help you navigate and make the most out of our software, whether you are searching for help to take care of your plants or if you are a plant nursery owner. It provides an overview of the software, its purpose, target audience, and prerequisites.
 Purpose of the user guide.
 ### Purpose of the User Guide:
