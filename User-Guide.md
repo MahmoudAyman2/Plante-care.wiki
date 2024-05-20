@@ -145,6 +145,8 @@ A11: Yes, you can change the app's theme by going to the "Settings" menu and sel
 * Utilize the Support Resources.
 * Experiment with App Settings.
 ## Best practices to enhance user experience.
+Easy Access to Core Features: Make key features like plant identification, care tips, and reminders easily accessible from the home screen.
+##
 
 # User Permissions and Security:
 ## Information on user roles and permissions.
