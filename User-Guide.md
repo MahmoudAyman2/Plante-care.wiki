@@ -59,13 +59,19 @@ Notifications: Indicates notifications that have not yet been displayed.
 ## Step-by-step guides for using plant-e-care.
 
 1. Create an Account:
-* Enter your email address and create a password,
+* Enter your email address and create a password.
 
 2. Set Preferences:
 * You might be asked to set your preferences regarding notifications, interests (e.g., indoor plants, garden plants), and location for personalized suggestions.
 
 3. Search for a specific plant:
-* You can search for the specific plant and it will show you the details
+* You can search for the specific plant and it will show you the details.
+
+4. temperature:
+* When you select your location, the temperature will appear based on your location.
+
+5. Notifications:
+*In an update related to the plant, a notification will be sent.
 
 
 # Data Input and Output:
