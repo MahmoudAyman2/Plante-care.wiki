@@ -2,22 +2,22 @@
 ## Overview:
 Welcome to the User Guide for the plant-e-care Platform! This guide is designed to help you navigate and make the most out of our software, whether you are searching for help to take care of your plants or if you are a plant nursery owner. It provides an overview of the software, its purpose, target audience, and prerequisites.
 Purpose of the user guide.
-### Purpose of the User Guide:
+## Purpose of the User Guide:
 The purpose of this user guide is to provide comprehensive guidance on using the plant-e-care Platform effectively. It aims to assist users in understanding the software's features, functionality, user interface, data input/output methods, troubleshooting, best practices, user permissions, security features, and support options.
-### Target audience and prerequisites.
+## Target audience and prerequisites.
 This user guide is intended for:
 
 assist individuals with a common concern for indoor plants. In a world increasingly dominated by technology, our app aims to serve as a user-friendly and practical tool for plant enthusiasts, simplifying maintaining healthy houseplants. By seamlessly blending the convenience of smartphones with the essential care our plants require, we strive to make plant care more accessible and straightforward for everyone.
 
 # User Interface Overview:
-### Description of the main interface elements:
+## Description of the main interface elements:
 The main interface consists of the following elements:
 Navigation Menu: Provides access to different sections of the platform.
 Plant Lists: Displayed in list form, showing plant name, age, and other details.
 Weather section: Users can see the weather conditions.
 Notifications: Indicates notifications that have not yet been displayed.
 
-### Explanation of menus, buttons, icons, and other interactive components.
+## Explanation of menus, buttons, icons, and other interactive components.
 ![settings](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/93b63f58-afe5-41ea-b529-0932bab8110e)
 
 * It can change the language and activate night mode.
@@ -47,7 +47,7 @@ Notifications: Indicates notifications that have not yet been displayed.
 * Users can search for plats or nurseries using keywords, location, and other filters.
 
 # Features and Functionality:
-### Detailed explanations of each major feature.
+## Detailed explanations of each major feature.
 * Search: Users can search for plats or nurseries using keywords, location, and other filters.
 * Chat: The user can talk with the nursery owner.
 * Settings: It can change the language and can activate night mode.
@@ -75,19 +75,19 @@ Notifications: Indicates notifications that have not yet been displayed.
 
 
 # Data Input and Output:
-### Explanation of data input methods.
+## Explanation of data input methods.
 Data input methods include filling out data, uploading images, and selecting options from dropdown menus.
-### Details on exporting or saving data.
+## Details on exporting or saving data.
 Users can export or save data by downloading images in PNG format
 
 # Troubleshooting and FAQs:
-### Common issues and solutions.
+## Common issues and solutions.
 * Common issues such as:- 
 * login problems.
 * search errors.
 * Adding data issues.
 * Problems with logging in, searching, and adding information are solved by sending an email to technical support.
-### Frequently asked questions and answers.
+## Frequently asked questions and answers.
 Q1: What is the Plant Care Application?
 
 A1: The Plant Care Application is a mobile app designed to help users manage and care for their indoor plants. It provides features such as plant databases, personalized plant profiles, care reminders, and community interactions.
@@ -133,7 +133,7 @@ Q11: Can I change the theme of the app?
 A11: Yes, you can change the app's theme by going to the "Settings" menu and selecting "Theme." Choose your preferred theme (e.g., light, dark) and the app will update its appearance.
 
 # Tips and Best Practices:
-### Suggestions for efficient use of the software.
+## Suggestions for efficient use of the software.
 * Complete Your Profile.
 * Add Detailed Plant Profiles.
 * Take Advantage of the Community.
@@ -144,22 +144,22 @@ A11: Yes, you can change the app's theme by going to the "Settings" menu and sel
 * Sync Across Devices.
 * Utilize the Support Resources.
 * Experiment with App Settings.
-### Best practices to enhance user experience.
+## Best practices to enhance user experience.
 
 # User Permissions and Security:
-### Information on user roles and permissions.
+## Information on user roles and permissions.
 Different user roles (e.g., client, nursery owner, administrator) have varying permissions and access levels, ensuring data privacy and security.
-### Guidance on security features and settings.
+## Guidance on security features and settings.
 Guidance on setting up account security features (e.g., two-factor authentication) and privacy settings is provided to users.
 
 # Support and Contact Information:
-### Contact details for customer support.
+## Contact details for customer support.
 Users can contact customer support via email or live chat for assistance with any issues or inquiries.
-### Links to online resources, forums, or community support.
+## Links to online resources, forums, or community support.
 Links to online resources, forums, or community support groups are provided for additional assistance and collaboration.
 
 # Glossary:
-### Definitions of key terms and acronyms used in the user guide.
+## Definitions of key terms and acronyms used in the user guide.
 Definitions of Key Terms and Acronyms Used in the User Guide:
 A glossary containing definitions of key terms and acronyms used throughout the user guide is included for reference.
 
