@@ -71,7 +71,7 @@ Notifications: Indicates notifications that have not yet been displayed.
 * When you select your location, the temperature will appear based on your location.
 
 5. Notifications:
-*In an update related to the plant, a notification will be sent.
+* In an update related to the plant, a notification will be sent.
 
 
 # Data Input and Output:
