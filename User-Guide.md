@@ -18,21 +18,37 @@ Weather section: Users can see the weather conditions.
 Notifications: Indicates notifications that have not yet been displayed.
 
 ## Explanation of menus, buttons, icons, and other interactive components.
+
 ![settings](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/93b63f58-afe5-41ea-b529-0932bab8110e)
+
 * It can change the language and activate night mode.
+
 ![explore](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/37c74160-7b6a-458e-8670-c595f72f6c77)
+
 * User can find any plant he wants to buy.
+
 ![plants](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/4d5d0a51-dab7-4b4b-937d-0abae3dbd35b)
+
 * User can see all his plants and can add new ones.
+
 ![weather](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/eb48dacc-4e8d-46dc-bcb4-33d1b7ef98fc)
+
 * It shows the temperature depending on its location.
+
 ![notifications](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/8887422a-fe6e-4d77-aceb-ba4cbd98414d)
+
 * Show notification.
+
 ![chat](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/07ca90c4-f6d6-4a68-b0ad-a8db854b13a3)
+
 * The user can talk with the nursery owner.
+
 ![profile](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/8a52cd05-e96a-4a87-9d36-65c5b531a3e5)
+
 * The user can edit his information.
+
 ![search](https://github.com/MahmoudAyman2/Plante-care/assets/163133700/937446eb-663b-4f59-b790-1500090b8c31)
+
 * Users can search for plats or nurseries using keywords, location, and other filters.
 # Features and Functionality:
 ## Detailed explanations of each major feature.
@@ -98,7 +114,7 @@ A5: To reset your password, go to the login screen and select "Forgot Password."
 
 Q6: How do I add a new plant to my profile?
 
-A6: To add a new plant, navigate to the "My Plants" section and tap the "Add Plant" button. Enter the plant's details, such as name, type, age. Save the information to add the plant to your profile.
+A6: To add a new plant, navigate to the "My Plants" section and tap the "Add Plant" button. Enter the plant's details, such as name, type, and age. Save the information to add the plant to your profile.
 
 Q7: Can I customize the notification settings?
 
@@ -146,11 +162,11 @@ Guidance on setting up account security features (e.g., two-factor authenticatio
 ## Contact details for customer support.
 Users can contact customer support via email or live chat for assistance with any issues or inquiries.
 ## Links to online resources, forums, or community support.
-Links to online resources, forums, or community support groups are provided for additional assistance and collaboration.
+I've included links to online resources, forums, or community support groups for additional assistance and collaboration.
 
 # Glossary:
 ## Definitions of key terms and acronyms used in the user guide.
 Definitions of Key Terms and Acronyms Used in the User Guide:
 A glossary containing definitions of key terms and acronyms used throughout the user guide is included for reference.
 
-This user guide aims to empower users with the knowledge and resources needed to make the most out of our application (Plant-E-Care). If you have any further questions or require assistance, please don't hesitate to contact our support team. Happy job hunting!
+This user guide aims to empower users with the knowledge and resources needed to make the most out of our application (Plant-E-Care). If you have any more questions or need help, please don't hesitate to contact our support team. Happy job hunting!
