@@ -64,7 +64,7 @@ Notifications: Indicates notifications that have not yet been displayed.
 2. Set Preferences:
 * You might be asked to set your preferences regarding notifications, interests (e.g., indoor plants, garden plants), and location for personalized suggestions.
 
-3ز Search for a specific plant:
+3. Search for a specific plant:
 * You can search for the specific plant and it will show you the details
 
 
