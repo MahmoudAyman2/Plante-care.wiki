@@ -47,7 +47,7 @@ The user can edit his information.
 Users can search for plats or nurseries using keywords, location, and other filters.
 
 # Features and Functionality:
-## Detailed explanations of each major feature.
+### Detailed explanations of each major feature.
 * Search: Users can search for plats or nurseries using keywords, location, and other filters.
 * Chat: The user can talk with the nursery owner.
 * Settings: It can change the language and can activate night mode.
